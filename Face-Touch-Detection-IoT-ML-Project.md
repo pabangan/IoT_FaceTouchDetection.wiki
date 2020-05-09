@@ -14,7 +14,7 @@
 ![UML](https://github.com/pabangan/IoT_FaceTouchDetection/blob/master/assets/tech_overview.PNG)
 
 ## Visual Results
-[Demo Download](https://github.com/pabangan/IoT_FaceTouchDetection/blob/master/assets/Demo_Video.mkv)
+[Demo Video Download](https://github.com/pabangan/IoT_FaceTouchDetection/blob/master/assets/Demo_Video.mkv)
 ![UML](https://github.com/pabangan/IoT_FaceTouchDetection/blob/master/assets/results.PNG)
 
 ## Source Code
